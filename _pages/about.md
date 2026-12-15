@@ -10,7 +10,7 @@ redirect_from:
 
 Hi! Welcome to my website. I am Shuo Li.
 
-I am currently a student at Fudan University. My academic interests include statistics, machine learning, and privacy-preserving data analysis.
+I am currently a Ph.D. student at Fudan University. My academic interests include statistics, machine learning, and privacy-preserving data analysis.
 
 ## Research Interests
 
