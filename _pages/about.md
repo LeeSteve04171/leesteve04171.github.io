@@ -8,9 +8,7 @@ redirect_from:
 ---
 ## About Me
 
-Hi! Welcome to my website. I am Shuo Li.
-
-I am currently a Ph.D. student at Fudan University. My academic interests include statistics, machine learning, and privacy-preserving data analysis.
+Hi, welcome to my website! I'm Shuo Li, currently a Ph.D. student at Fudan University. My work focuses on statistics, machine learning, and privacy-preserving algorithms.
 
 ## Research Interests
 
@@ -23,6 +21,4 @@ I am currently a Ph.D. student at Fudan University. My academic interests includ
 
 ## Contact
 
-You can contact me at [lis26@m.fudan.edu.cn](mailto:lis26@m.fudan.edu.cn).
-
-You can also find me on [GitHub](https://github.com/LeeSteve04171).
+Feel free to contact me at [lis26@m.fudan.edu.cn](mailto:lis26@m.fudan.edu.cn) or find me on [GitHub](https://github.com/LeeSteve04171).
