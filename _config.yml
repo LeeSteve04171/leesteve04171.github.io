@@ -22,7 +22,7 @@ repository: "LeeSteve04171/ShuoLi"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "profile-square-1000.jpg"
   name             : "Shuo Li"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Student in Statistics"
